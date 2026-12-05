@@ -14,7 +14,7 @@
     </div>
     <div class="nav-links">
         <a href="team.html">Team</a>
-        <a href="project.html">Project</a>
+        <a href="project.html" class="active">Project</a>
         <a href="development.html">Development</a>
         <a href="schedule.html">Schedule</a>
         <a href="documents.html">Documents</a>
@@ -24,50 +24,58 @@
 <main class="page-content">
     <h1>Project</h1>
 
-    <h2>Description</h2>
+    <section class="box project-row">
+        <div class="project-text">
+            <h3>Fish Monitoring in the Grand Canyon</h3>
 
-    <h3>Fish Monitoring in the Grand Canyon</h3>
-    <section class="box">
-        <p>The Arizona Game and Fish Department, U.S. Geological Survey, and U.S. Fish and Wildlife Service conduct and support fish monitoring in the Colorado River and Grand Canyon. Biologists collect information on about 150,000 to 200,000 fish each year, including species, length, weight, and location. Many fish also have Passive Integrated Transponder (PIT) tags that allow them to be identified if they are recaptured.</p>
+            <p>The Arizona Game and Fish Department, U.S. Geological Survey, and U.S. Fish and Wildlife Service conduct and support fish monitoring in the Colorado River and Grand Canyon. Biologists collect information on about 150,000 to 200,000 fish each year, including species, length, weight, and location. Biologists use small electronic tags called Passive Integrated Transponder (PIT) tags to identify individual fish and track their capture history over time.</p>
 
-        <p>This information helps researchers track fish populations and better understand changes in the river ecosystem. Because this work is done in remote field locations, biologists need dependable software that helps them enter and review accurate data.</p>
+            <p>This information helps researchers track fish populations and better understand changes in the river ecosystem. Because this work is done in remote field locations, biologists need dependable software that helps them enter and review accurate data.</p>
+        </div>
+
+        <figure class="project-figure">
+            <img src="images/project/field_data_entry.png" alt="Fish monitoring data being entered in the field">
+            <figcaption>Fish monitoring data being entered along the Colorado River.</figcaption>
+        </figure>
     </section>
 
-    <figure class="project-figure">
-        <img src="images/project/field_data_entry.png" alt="Fish monitoring data being entered in the field">
-        <figcaption>Fish monitoring data being entered along the Colorado River.</figcaption>
-    </figure>
+    <section class="box project-row reverse">
+        <div class="project-text">
+            <h3>The Current Problem</h3>
 
-    <h3>The Current Problem</h3>
-    <section class="box">
-        <p>Field crews currently use SHOALS, an older Windows program that has not been updated regularly. Biologists use it to record fish measurements and PIT tag information, review previous captures, and manage data collected during field surveys.</p>
+            <p>Field biologists currently use SHOALS, an older Windows program that has not been updated recently. Biologists use it to record fish measurements and PIT tag information, review previous captures, and manage data collected during field surveys.</p>
 
-        <p>Because SHOALS is aging, the agencies need a dependable replacement that can continue to be maintained and work with newer computers and survey equipment. A previous NAU Capstone team began that replacement by creating CRAB CAKES v1, but more work is still needed before it is ready for field use.</p>
+            <p>Because SHOALS is aging, the agencies need a dependable replacement that can continue to be maintained and work with newer computers and survey equipment. A previous NAU Capstone team began that replacement by creating CRAB CAKES v1, but more work is still needed before it is ready for field use.</p>
+        </div>
+
+        <figure class="project-figure">
+            <img src="images/project/shoals.png" alt="SHOALS specimen data entry screen">
+            <figcaption>SHOALS, the legacy program used to record fish survey data.</figcaption>
+        </figure>
     </section>
 
-    <figure class="project-figure">
-        <img src="images/project/shoals.png" alt="SHOALS specimen data entry screen">
-        <figcaption>SHOALS, the legacy program used to record fish survey data.</figcaption>
-    </figure>
+    <section class="box project-row">
+        <div class="project-text">
+            <h3>CRAB CAKES v2</h3>
 
-    <h3>CRAB CAKES v2</h3>
-    <section class="box">
-        <p>CRAB CAKES stands for Colorado River Area Biologists Computer-Aided Knowledge Entry System. CRAB CAKES v1 was created by the previous NAU Capstone team, SharkBytes. PIT Crew is continuing that work and improving the application so it can better support field biologists.</p>
+            <p>CRAB CAKES stands for Colorado River Area Biologists Computer-Aided Knowledge Entry System. CRAB CAKES v1 was created by the previous NAU Capstone team, SharkBytes. PIT Crew is continuing that work and improving the application so it can better support field biologists.</p>
 
-        <p>Our main focus areas include scanner connectivity, PIT tag history, QA/QC visualizations, a clearer interface, local backups, export features, and support for both Windows and Linux.</p>
+            <p>Although CRAB CAKES v1 was a good starting point, there are still some issues that need to be addressed. These include unreliable Bluetooth connectivity, limited backup options, and a lack of Linux support. The interface and tools for reviewing survey data also need some improvements.</p>
+
+            <p>Our main focus areas include scanner connectivity, PIT tag history, QA/QC visualizations, a clearer interface, local backups, export features, and support for both Windows and Linux.</p>
+        </div>
+
+        <figure class="project-figure">
+            <img src="images/project/crab_cakes_v1.png" alt="CRAB CAKES v1 specimen entry screen">
+            <figcaption>Specimen entry screen from CRAB CAKES v1, developed by SharkBytes.</figcaption>
+        </figure>
     </section>
 
-    <figure class="project-figure">
-        <img src="images/project/crab_cakes_v1.png" alt="CRAB CAKES v1 specimen entry screen">
-        <figcaption>Specimen entry screen from CRAB CAKES v1, developed by SharkBytes.</figcaption>
-    </figure>
-
-    <h3>Why It Matters</h3>
     <section class="box">
-        <p>With so many fish recorded every year, even small data-entry mistakes can affect research. Field crews need a way to catch possible errors early, compare current measurements with older records, and review their data before leaving the field.</p>
+        <h3>Why It Matters</h3>
 
-        <p>A reliable and easy-to-use replacement for SHOALS will help support accurate fish monitoring and long-term conservation work in the Grand Canyon.</p>
-    </section>
+<p>Fish monitoring plays an important role in understanding fish populations and the overall health of the Colorado River. Since biologists collect large amounts of data while working in remote areas, they need reliable software that supports their existing survey process. CRAB CAKES v2 aims to make collecting, reviewing, and managing this data easier while reducing the time biologists spend dealing with software limitations. By providing a more reliable replacement for SHOALS, our project will help support ongoing research and conservation efforts in the Grand Canyon.</p>    
+</section>
 
     <!-- High-Level Requirements -->
     <h2>High-Level Requirements</h2>
@@ -100,8 +108,7 @@
     <section class="box">
         <p>PIT Crew is improving the existing Flutter desktop application instead of building an entirely new system. Biologists will be able to create or open a project, connect a PIT tag scanner, enter and review specimen data, and continue working without internet access. Local storage and external backups will help protect collected records.</p>
 
-        <p>Our current work includes QA/QC tools that use saved fish records to generate length-versus-weight plots, species counts, customizable graphs, pivot tables, and summary statistics. We are also continuing work on scanner reliability, PIT tag history, Linux support, and other field workflows.</p>
-    </section>
+<p>Biologists will also be able to look up previous fish capture information, review their survey data through graphs and summaries, and export their records for use in existing research databases. Our goal is to provide a reliable replacement for SHOALS that works on both Windows and Linux without changing how biologists conduct their surveys.</p>    </section>
 </main>
 
 </body>

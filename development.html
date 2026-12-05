@@ -15,7 +15,7 @@
     <div class="nav-links">
         <a href="team.html">Team</a>
         <a href="project.html">Project</a>
-        <a href="development.html">Development</a>
+        <a href="development.html" class="active">Development</a>
         <a href="schedule.html">Schedule</a>
         <a href="documents.html">Documents</a>
     </div>
@@ -26,9 +26,7 @@
 
     <section class="box">
         <h2>Design Approach</h2>
-        <p>Instead of starting over, we are building on CRAB CAKES v1 and improving the parts that still need work. This gives us more time to fix existing issues and add the features our sponsors asked for.</p>
-
-        <p>Our goal is to make the application more reliable and easier to use in the field while keeping the workflow familiar for biologists. We are also using SHOALS as a reference for layout and workflow ideas since it is the program our sponsors already know.</p>
+        <p>We are building on CRAB CAKES v1 rather than creating a new application from scratch. This gives us more time to fix existing issues and add the features our sponsors asked for. Our goal is to make the application more reliable and easier to use in the field while keeping the workflow familiar for biologists. We are also using SHOALS as a reference for layout and workflow ideas since it is the program our sponsors already know.</p>
     </section>
 
     <section class="box">
@@ -44,58 +42,97 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Flutter &amp; Dart</td>
-                        <td>Used to develop CRAB CAKES v2. Since the existing application was already built with Flutter and Dart, continuing with them lets us improve the same codebase instead of rebuilding the project from scratch.</td>
+                        <td>Flutter</td>
+                        <td>Framework used to build the desktop application for Windows and Linux.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dart</td>
+                        <td>Programming language used to develop the application.</td>
                     </tr>
 
                     <tr>
                         <td>SQLite</td>
-                        <td>Used for local data storage so survey records can be saved and accessed without an internet connection.</td>
+                        <td>Database used to store and access fish survey records locally.</td>
                     </tr>
 
                     <tr>
-                        <td>fl_chart</td>
-                        <td>Used to create QA/QC graphs like fish counts, length-versus-weight plots, and other data summaries.</td>
+                        <td>Bluetooth</td>
+                        <td>Wireless technology used to connect PIT tag scanners to the application.</td>
+                    </tr>
+
+                    <tr>
+                        <td>PIT Tags &amp; Scanners</td>
+                        <td>Used to identify individual fish and record their unique tag numbers. Supported scanner models are the Biomark HPR Plus and HPR Lite.</td>
+                    </tr>
+
+                    <tr>
+                        <td>USB Drives &amp; SD Cards</td>
+                        <td>External storage devices used to back up survey data.</td>
                     </tr>
 
                     <tr>
                         <td>Git &amp; GitHub</td>
-                        <td>Used to manage our code, track changes, and collaborate on development as a team.</td>
+                        <td>Used to manage code, track changes, and collaborate as a team.</td>
+                    </tr>
+
+                    <tr>
+                        <td>GitHub Actions</td>
+                        <td>Used to automate application builds and help verify Linux compatibility.</td>
                     </tr>
 
                     <tr>
                         <td>Visual Studio Code</td>
-                        <td>Used as our main development environment for writing, testing, and debugging the application.</td>
+                        <td>Code editor used to develop, test, and debug the application.</td>
                     </tr>
                 </tbody>
             </table>
         </div>
     </section>
 
+    <section class="box codebase-section">
+        <h2>Project Codebase</h2>
+        <p>You can view our project code and development progress in the CRAB CAKES v2 GitHub repository.</p>
+
+        <a class="repository-link" href="https://github.com/ard584/crab_cakes_v2" target="_blank">
+            View CRAB CAKES v2 Repository
+        </a>
+    </section>
+
     <section class="box">
         <h2>System Overview</h2>
 
-        <p>CRAB CAKES v2 is a desktop application that helps field biologists collect, review, and manage fish survey data. Users can enter sample and specimen information, scan PIT tags, review previous records, and check their data through QA/QC graphs and summaries.</p>
+        <p>CRAB CAKES v2 is a desktop application designed to help field biologists collect, review, and manage fish survey data. The existing application allows users to enter sample and specimen information and store data locally so it can be used offline in remote field locations.</p>
 
-        <p>The application stores survey data locally so it can be used offline in remote field locations. It also supports imported project settings, previous PIT tag records, external backups, and exporting survey data for use in agency research databases.</p>
+        <p>So far, our team has developed prototypes for QA/QC graphs, Bluetooth scanner connectivity, and PIT tag history. We plan to continue improving these features next semester, along with external backups, data export, Linux compatibility, and the overall user interface.</p>
 
-        <h3>System Context</h3>
+        <div class="system-grid">
+            <div class="system-column">
+                <h3>System Context</h3>
 
-        <div class="diagram-wrapper">
-            <figure class="system-diagram">
-                <img src="images/project/System%20Context.png" alt="CRAB CAKES v2 System Context Diagram">
-            </figure>
+                <div class="diagram-wrapper">
+                    <figure class="system-diagram">
+                        <a href="images/project/System%20Context.png" target="_blank">
+                            <img src="images/project/System%20Context.png" alt="CRAB CAKES v2 System Context Diagram">
+                        </a>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="system-column">
+                <h3>System Architecture</h3>
+
+                <div class="diagram-wrapper architecture-diagram">
+                    <figure class="system-diagram">
+                        <a href="images/development/Architecture%20Diagram.png" target="_blank">
+                            <img src="images/development/Architecture%20Diagram.png" alt="CRAB CAKES v2 System Architecture Diagram">
+                        </a>
+                    </figure>
+                </div>
+            </div>
         </div>
-
-        <h3>System Architecture</h3>
 
         <p>The system connects to PIT tag scanners through Bluetooth and uses a local SQLite database to store fish records. Saved data is used for QA/QC graphs, summaries, and external-drive backups without requiring an internet connection.</p>
-
-        <div class="diagram-wrapper">
-            <figure class="system-diagram">
-                <img src="images/development/Architecture%20Diagram.png" alt="CRAB CAKES v2 System Architecture Diagram">
-            </figure>
-        </div>
     </section>
 
     <section class="box">
@@ -104,32 +141,32 @@
         <div class="development-grid">
             <div class="development-card">
                 <h3>QA/QC Features</h3>
-                <p>We developed a working prototype that displays fish counts, length-versus-weight graphs, custom X-Y plots, pivot tables, and summary statistics using saved survey data. These features help users review their data and identify possible outliers.</p>
+                <p>So far, we have developed a working prototype that includes fish counts, length-versus-weight graphs, custom X-Y plots, pivot tables, and summary statistics. These tools will help biologists review their data and catch possible mistakes.</p>
             </div>
 
             <div class="development-card">
                 <h3>Bluetooth Connectivity</h3>
-                <p>We successfully tested Bluetooth scanner connectivity on Windows and were able to automatically enter scanned PIT tag numbers into the application. We are still working on improving reliability.</p>
+                <p>We were able to connect a PIT tag scanner on Windows and automatically enter scanned tag numbers into the application. We still need to do more testing to make sure the connection is reliable.</p>
             </div>
 
             <div class="development-card">
                 <h3>PIT Tag History</h3>
-                <p>We created an initial prototype that displays previous fish capture information using test data. Our next steps are importing real historical records and adding warnings when current fish data does not match previous records.</p>
+                <p>Our current prototype displays previous fish capture information using test data. The next step is to import actual fish records and add warnings when certain measurements or species information differ from previous captures.</p>
             </div>
 
             <div class="development-card">
                 <h3>GUI Improvements</h3>
-                <p>We started redesigning the sample and specimen entry screens to better match the field workflow and make data entry easier for biologists.</p>
+                <p>We have started updating the sample and specimen entry screens using SHOALS as a reference. The goal is to make data entry easier without changing how biologists conduct their surveys.</p>
             </div>
 
             <div class="development-card">
                 <h3>Cross-Platform Support</h3>
-                <p>Since our sponsors want the application to work on both Windows and Linux, we have also started testing cross-platform support. So far, we have successfully built the application for Linux, but more testing is still needed.</p>
+                <p>The application has been successfully built for Linux, but more testing is needed to make sure all the features work on both Windows and Linux.</p>
             </div>
 
             <div class="development-card">
                 <h3>Backups and Export</h3>
-                <p>We are continuing work on local backups and survey data export so users can protect their records and share them in the formats needed by the agencies.</p>
+                <p>Next semester, we plan to continue improving the existing backup and export features. This includes backing up data to external drives and making sure survey records can be exported in the formats our sponsors need.</p>
             </div>
         </div>
     </section>
@@ -141,7 +178,7 @@
             <a href="images/development/QAQC.png" target="_blank">
                 <img src="images/development/QAQC.png" alt="QA/QC length-versus-weight scatter plot">
             </a>
-            <figcaption>QA/QC Graphs — Length vs. Weight</figcaption>
+            <figcaption>QA/QC Graphs - Length vs. Weight</figcaption>
         </figure>
 
         <figure class="prototype-image">
@@ -165,15 +202,6 @@
             <figcaption>PIT Tag History Prototype</figcaption>
         </figure>
     </div>
-
-    <section class="box codebase-section">
-        <h2>Project Codebase</h2>
-        <p>You can view our project code and development progress in the CRAB CAKES v2 GitHub repository.</p>
-
-        <a class="repository-link" href="https://github.com/ard584/crab_cakes_v2" target="_blank">
-            View CRAB CAKES v2 Repository
-        </a>
-    </section>
 </main>
 
 </body>

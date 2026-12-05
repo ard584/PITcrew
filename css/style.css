@@ -250,6 +250,25 @@ main a:hover {
     margin-bottom: 0;
 }
 
+.team-event-photo {
+    max-width: 600px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.team-event-photo img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.team-event-photo figcaption {
+    color: #c8e7a4;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+/* Project page images and text */
+
 .project-figure {
     max-width: 500px;
     margin: 25px auto 40px;
@@ -266,6 +285,51 @@ main a:hover {
     font-size: 15px;
     color: #c8e7a4;
     margin-top: 10px;
+}
+
+.project-row {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.project-row.reverse {
+    flex-direction: row-reverse;
+}
+
+.project-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.project-text h3 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.project-text p:last-child {
+    margin-bottom: 0;
+}
+
+.project-row .project-figure {
+    flex: 0 0 40%;
+    min-width: 0;
+    margin: 0;
+}
+
+.project-row .project-figure img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    border-radius: 12px;
+}
+
+.project-row .project-figure figcaption {
+    font-size: 14px;
+}
+
+.box > h3:first-child {
+    margin-top: 0;
 }
 
 .requirements-grid,
@@ -307,10 +371,10 @@ main a:hover {
 
 .technology-table th,
 .technology-table td {
-    padding: 18px 20px;
+    padding: 10px 20px;
     text-align: left;
     border-bottom: 1px solid #647580;
-    vertical-align: top;
+    vertical-align: middle;
 }
 
 .technology-table th {
@@ -332,6 +396,8 @@ main a:hover {
     border-bottom: none;
 }
 
+/* System diagrams */
+
 .diagram-wrapper {
     max-width: 650px;
     margin: 25px auto;
@@ -349,6 +415,37 @@ main a:hover {
     width: 100%;
     height: auto;
     display: block;
+}
+
+.architecture-diagram {
+    max-width: 350px;
+}
+
+.system-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: 30px;
+    align-items: start;
+    margin: 30px 0;
+}
+
+.system-column {
+    min-width: 0;
+}
+
+.system-column h3 {
+    text-align: center;
+    margin: 0 0 20px;
+}
+
+.system-column .diagram-wrapper {
+    width: 100%;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.system-column .architecture-diagram {
+    max-width: 350px;
 }
 
 .development-grid {
@@ -386,6 +483,40 @@ main a:hover {
     background-color: #385669;
     color: #e5f5ca;
     text-decoration: none;
+}
+
+.prototype-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 800px;
+    gap: 25px;
+    margin: 25px auto 40px;
+}
+
+.prototype-image {
+    margin: 0;
+    text-align: center;
+}
+
+.prototype-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: #e7f0f8;
+    border-radius: 10px;
+    display: block;
+}
+
+.prototype-image figcaption {
+    font-size: 16px;
+    color: #c8e7a4;
+    margin-top: 12px;
+    margin-bottom: 15px;
+}
+
+.single-prototype {
+    max-width: 850px;
+    margin: 25px auto 0;
 }
 
 .month-heading {
@@ -435,6 +566,8 @@ main a:hover {
     color: #dbe5ec;
     line-height: 1.5;
 }
+
+/* Mobile layout */
 
 @media (max-width: 768px) {
     nav {
@@ -516,6 +649,18 @@ main a:hover {
         font-size: 28px;
     }
 
+    .project-row,
+    .project-row.reverse {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .project-row .project-figure {
+        flex: none;
+        width: 100%;
+        max-width: 450px;
+    }
+
     .month-heading {
         display: block;
     }
@@ -525,7 +670,9 @@ main a:hover {
     }
 
     .development-grid,
-    .requirements-grid {
+    .requirements-grid,
+    .prototype-grid,
+    .system-grid {
         grid-template-columns: 1fr;
     }
 
@@ -536,6 +683,10 @@ main a:hover {
     }
 
     .diagram-wrapper {
+        padding: 12px;
+    }
+
+    .system-column .diagram-wrapper {
         padding: 12px;
     }
 }
@@ -560,62 +711,15 @@ main a:hover {
     }
 }
 
-.prototype-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 35px 24px;
-    margin: 25px 0 60px;
+.system-grid {
+    align-items: stretch;
 }
 
-.prototype-image {
-    margin: 0;
-    text-align: center;
+.system-column {
+    display: flex;
+    flex-direction: column;
 }
 
-.prototype-image img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: contain;
-    background-color: #e7f0f8;
-    border-radius: 10px;
-    display: block;
-}
-
-.prototype-image figcaption {
-    font-size: 16px;
-    color: #c8e7a4;
-    margin-top: 12px;
-    margin-bottom: 15px;
-}
-
-.single-prototype {
-    max-width: 850px;
-    margin: 25px auto 0;
-}
-
-.diagram-wrapper {
-    max-width: 650px;
-}
-
-@media (max-width: 768px) {
-    .prototype-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-.team-event-photo {
-    max-width: 850px;
-    margin: 0 auto 40px;
-    text-align: center;
-}
-
-.team-event-photo img {
-    width: 100%;
-    border-radius: 12px;
-}
-
-.team-event-photo figcaption {
-    color: #c8e7a4;
-    font-size: 15px;
-    margin-top: 10px;
+.system-column .diagram-wrapper {
+    margin: auto;
 }

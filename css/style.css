@@ -1,5 +1,6 @@
-/* General site colors and layout */
-* { box-sizing: border-box; }
+* {
+    box-sizing: border-box;
+}
 
 body {
     font-family: Arial, sans-serif;
@@ -38,6 +39,11 @@ nav {
     white-space: nowrap;
 }
 
+.topLogo a {
+    color: inherit;
+    text-decoration: none;
+}
+
 .nav-links {
     display: flex;
     align-items: center;
@@ -49,7 +55,8 @@ nav {
 nav > a {
     color: white;
     text-decoration: none;
-    font-size: 16px;
+    font-size: 18px;
+    font-weight: 500;
 }
 
 .nav-links a:hover,
@@ -86,7 +93,7 @@ h2 {
 }
 
 h3, h4 {
-    color: #dae0e8;
+    color: #c8e7a4;
 }
 
 .box {
@@ -108,7 +115,6 @@ main a:hover {
     color: #e5f5ca;
 }
 
-/* Homepage */
 .pitHeader {
     position: relative;
     background-image:
@@ -188,42 +194,37 @@ main a:hover {
     object-fit: contain;
 }
 
-/* Team page */
 .team-intro, .schedule-intro {
     text-align: center;
     margin: 0 auto 35px;
 }
 
-.team-intro h1 {
-    font-size: 70px;
-}
-
 .team-intro p {
-    font-size: 20px;
-    color: white;
+    font-size: 18px;
+    margin: 0;
 }
 
 .team-details {
     display: flex;
     align-items: center;
-    gap: 60px;
-    padding: 60px 7%;
+    gap: 40px;
+    padding: 35px;
+    border-top: 4px solid #c8e7a4;
 }
 
-.team-details:nth-of-type(even) {
+.team-details.reverse {
     flex-direction: row-reverse;
-    background-color: #45545e;
 }
 
 .memberCard {
     flex: 1;
+    min-width: 0;
 }
 
 .team-details img {
-    flex: 1;
-    width: 100%;
-    max-width: 400px;
-    height: 450px;
+    width: 35%;
+    max-width: 350px;
+    height: 400px;
     object-fit: cover;
     border-radius: 10px;
 }
@@ -232,22 +233,23 @@ main a:hover {
     text-align: left;
     color: white;
     font-size: 32px;
-    margin: 0 0 15px;
+    margin: 0 0 20px;
 }
 
 .memberCard h3 {
-    font-size: 16px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    margin: 0 0 4px;
+    font-size: 18px;
+    margin: 0 0 6px;
 }
 
 .memberCard p {
     margin: 0 0 18px;
-    color: #dbe5ec;
+    color: #f5f7f9;
 }
 
-/* Project page */
+.memberCard p:last-child {
+    margin-bottom: 0;
+}
+
 .project-figure {
     max-width: 500px;
     margin: 25px auto 40px;
@@ -257,14 +259,135 @@ main a:hover {
 .project-figure img {
     max-width: 100%;
     max-height: 320px;
+    border-radius: 12px;
 }
 
 .project-figure figcaption {
     font-size: 15px;
-    color: #d8e3ec;
+    color: #c8e7a4;
+    margin-top: 10px;
 }
 
-/* Roadmap */
+.requirements-grid,
+.development-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.requirements-grid {
+    margin-bottom: 35px;
+}
+
+.requirement-card {
+    margin: 0;
+}
+
+.requirement-card h3 {
+    font-size: 22px;
+    margin-top: 0;
+}
+
+.requirement-card p,
+.development-card p {
+    margin-bottom: 0;
+}
+
+.technology-table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.technology-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.technology-table th,
+.technology-table td {
+    padding: 18px 20px;
+    text-align: left;
+    border-bottom: 1px solid #647580;
+    vertical-align: top;
+}
+
+.technology-table th {
+    background-color: #283d4c;
+    color: white;
+}
+
+.technology-table td:first-child {
+    width: 28%;
+    color: #c8e7a4;
+    font-weight: bold;
+}
+
+.technology-table tbody tr:nth-child(even) {
+    background-color: #3b4c58;
+}
+
+.technology-table tr:last-child td {
+    border-bottom: none;
+}
+
+.diagram-wrapper {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 20px;
+    background-color: #dce8d2;
+    border-radius: 12px;
+}
+
+.system-diagram {
+    margin: 0;
+    text-align: center;
+}
+
+.system-diagram img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.development-grid {
+    margin-top: 25px;
+}
+
+.development-card {
+    background-color: #304654;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.development-card h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.codebase-section {
+    text-align: center;
+}
+
+.repository-link {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 14px 26px;
+    background-color: #304654;
+    color: #c8e7a4;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.repository-link:hover,
+.document-link:hover {
+    background-color: #385669;
+    color: #e5f5ca;
+    text-decoration: none;
+}
+
 .month-heading {
     display: flex;
     align-items: baseline;
@@ -283,21 +406,21 @@ main a:hover {
 }
 
 .document-list {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
     gap: 15px;
     margin-top: 20px;
 }
 
 .document-link {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    flex: 1 1 250px;
-    max-width: 350px;
-    min-height: 65px;
-    padding: 12px;
+    gap: 8px;
+    min-height: 140px;
+    padding: 20px;
     border-radius: 8px;
     background-color: #304654;
     color: #c8e7a4;
@@ -306,14 +429,14 @@ main a:hover {
     text-decoration: none;
 }
 
-.document-link:hover {
-    background-color: #385669;
-    color: #e5f5ca;
-    text-decoration: underline;
+.document-description {
+    font-size: 14px;
+    font-weight: normal;
+    color: #dbe5ec;
+    line-height: 1.5;
 }
 
-/* Phones and small screens */
-@media (max-width: 750px) {
+@media (max-width: 768px) {
     nav {
         justify-content: center;
         padding: 12px 14px;
@@ -324,8 +447,13 @@ main a:hover {
         justify-content: center;
     }
 
-    .topLogo img { height: 70px; }
-    .topLogo span { font-size: 26px; }
+    .topLogo img {
+        height: 70px;
+    }
+
+    .topLogo span {
+        font-size: 26px;
+    }
 
     .nav-links {
         width: 100%;
@@ -333,15 +461,25 @@ main a:hover {
         gap: 10px 16px;
     }
 
-    .nav-links a, nav > a { font-size: 14px; }
+    .nav-links a, nav > a {
+        font-size: 14px;
+    }
 
     .page-content {
         padding: 28px 16px;
     }
 
-    h1 { font-size: 36px; }
-    h2 { font-size: 26px; }
-    .box { padding: 20px; }
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 26px;
+    }
+
+    .box {
+        padding: 20px;
+    }
 
     .pitHeader {
         min-height: 65vh;
@@ -353,28 +491,131 @@ main a:hover {
         line-height: 1.05;
     }
 
-    .pitHeaderInfo p { font-size: 16px; }
-    .team, .sponsors { flex-direction: column; }
+    .pitHeaderInfo p {
+        font-size: 16px;
+    }
+
+    .team, .sponsors {
+        flex-direction: column;
+    }
 
     .team-details,
-    .team-details:nth-of-type(even) {
-        flex-direction: column;
+    .team-details.reverse {
+        flex-direction: column-reverse;
         gap: 25px;
-        padding: 28px 12px;
     }
 
     .team-details img {
-        max-width: 100%;
-        height: auto;
-        max-height: 420px;
+        width: 100%;
+        max-width: 300px;
+        height: 350px;
     }
 
-    .team-intro h1 { font-size: 40px; }
-    .month-heading { display: block; }
+    .memberCard h2 {
+        text-align: center;
+        font-size: 28px;
+    }
+
+    .month-heading {
+        display: block;
+    }
+
+    .document-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .development-grid,
+    .requirements-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .technology-table th,
+    .technology-table td {
+        padding: 10px;
+        overflow-wrap: anywhere;
+    }
+
+    .diagram-wrapper {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 450px) {
+    .document-list {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width: 380px) {
-    .nav-links { gap: 8px 12px; }
-    .nav-links a, nav > a { font-size: 13px; }
-    .pitHeaderInfo h1 { font-size: 37px; }
+    .nav-links {
+        gap: 8px 12px;
+    }
+
+    .nav-links a, nav > a {
+        font-size: 13px;
+    }
+
+    .pitHeaderInfo h1 {
+        font-size: 37px;
+    }
+}
+
+.prototype-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 24px;
+    margin: 25px 0 60px;
+}
+
+.prototype-image {
+    margin: 0;
+    text-align: center;
+}
+
+.prototype-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background-color: #e7f0f8;
+    border-radius: 10px;
+    display: block;
+}
+
+.prototype-image figcaption {
+    font-size: 16px;
+    color: #c8e7a4;
+    margin-top: 12px;
+    margin-bottom: 15px;
+}
+
+.single-prototype {
+    max-width: 850px;
+    margin: 25px auto 0;
+}
+
+.diagram-wrapper {
+    max-width: 650px;
+}
+
+@media (max-width: 768px) {
+    .prototype-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.team-event-photo {
+    max-width: 850px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.team-event-photo img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.team-event-photo figcaption {
+    color: #c8e7a4;
+    font-size: 15px;
+    margin-top: 10px;
 }
